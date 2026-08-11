@@ -1,0 +1,80 @@
+name: Bug Report / Bug 报告
+description: Report a reproducible problem in CrazyChess / 报告可复现的问题
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-info
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping test CrazyChess. Please do not include passwords, download keys, payment details, or other private information.
+
+        感谢你参与测试。请勿填写密码、Download Key、付款信息或其他隐私内容。
+  - type: input
+    id: version
+    attributes:
+      label: Game version / 游戏版本
+      description: Shown in the game header and main menu / 可在游戏标题栏及主菜单查看
+      placeholder: 0.1.0-alpha.1
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser / 浏览器
+      options:
+        - Chrome
+        - Firefox
+        - Safari
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system / 操作系统
+      placeholder: macOS 15, Windows 11, iPadOS 19…
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / 设备
+      placeholder: MacBook Air M1, desktop PC, iPad…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps / 复现步骤
+      description: List the smallest reliable sequence that causes the problem / 请列出能稳定触发问题的最短步骤
+      placeholder: |
+        1. Start a local game
+        2. Move…
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result / 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video / 截图或视频
+      description: Optional. Drag files here after removing private information. / 可选。移除隐私信息后可将文件拖到这里。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Final checks / 最后确认
+      options:
+        - label: I searched existing issues and removed sensitive information. / 我已搜索现有 Issue，并移除了敏感信息。
+          required: true

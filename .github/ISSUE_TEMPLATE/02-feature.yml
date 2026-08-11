@@ -1,0 +1,38 @@
+name: Feature Request / 功能建议
+description: Suggest an improvement or a future crazy rule / 建议改进或未来的疯狂规则
+title: "[Feature]: "
+labels:
+  - feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep the idea easy to understand and explain how it improves the game. Crazy does not have to mean random.
+
+        请让想法容易理解，并说明它如何改善游戏。“疯狂”并不等于完全随机。
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity / 问题或机会
+      description: What feels missing, confusing, or less fun? / 目前有什么缺失、难懂或不够有趣？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change / 建议方案
+      description: Describe the behavior from the player's perspective. / 请从玩家视角描述具体效果。
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Trade-offs or alternatives / 取舍或替代方案
+      description: Optional / 可选
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Final check / 最后确认
+      options:
+        - label: I searched existing issues and did not include sensitive information. / 我已搜索现有 Issue，且未包含敏感信息。
+          required: true
